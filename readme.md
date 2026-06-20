@@ -41,7 +41,7 @@ Triova AI supports voice-based communication.
 
 ---
 
-## 📂 File Attachment Support
+##  File Attachment Support
 
 Users can attach different types of files:
 
