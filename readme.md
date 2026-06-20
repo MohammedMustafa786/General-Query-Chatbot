@@ -1,6 +1,6 @@
 #  Triova AI - Intelligent Desktop AI Assistant
 
-![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
+![Python](https://img.shields.io/badge/Python-blue.svg)
 ![Tkinter](https://img.shields.io/badge/GUI-Tkinter-orange.svg)
 ![Google Gemini](https://img.shields.io/badge/AI-Google%20Gemini-green.svg)
 ![License](https://img.shields.io/badge/License-MIT-purple.svg)
@@ -26,7 +26,7 @@ The main goal of this project is to demonstrate the integration of **Artificial 
 
 ---
 
-## 🎤 Voice Interaction
+##  Voice Interaction
 
 Triova AI supports voice-based communication.
 
@@ -125,7 +125,7 @@ This feature adds an interactive learning element to the application.
 
 ## Programming Language
 
-- Python 3.x
+- Python
 
 ## Artificial Intelligence
 
@@ -331,13 +331,13 @@ git push origin feature-name
 
 ---
 
-# 📜 License
+#  License
 
 This project is licensed under the MIT License.
 
 ---
 
-# 👨‍💻 Author
+#  Author
 
 **Mohammed Mustafa**
 
