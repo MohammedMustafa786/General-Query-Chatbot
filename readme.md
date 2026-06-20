@@ -1,11 +1,11 @@
-# 🤖 Triova AI - Intelligent Desktop AI Assistant
+#  Triova AI - Intelligent Desktop AI Assistant
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
 ![Tkinter](https://img.shields.io/badge/GUI-Tkinter-orange.svg)
 ![Google Gemini](https://img.shields.io/badge/AI-Google%20Gemini-green.svg)
 ![License](https://img.shields.io/badge/License-MIT-purple.svg)
 
-## 📌 Overview
+##  Overview
 
 **Triova AI** is a smart desktop-based AI assistant developed using Python. It integrates Google's Gemini AI model with a modern graphical user interface to provide an interactive chatbot experience.
 
@@ -15,9 +15,9 @@ The main goal of this project is to demonstrate the integration of **Artificial 
 
 ---
 
-# ✨ Features
+#  Features
 
-## 🧠 AI-Powered Conversations
+##  AI-Powered Conversations
 
 - Powered by Google's Gemini Generative AI model.
 - Provides intelligent and context-aware responses.
@@ -55,7 +55,7 @@ The feature provides a foundation for future document-based AI analysis.
 
 ---
 
-## 💬 Chat History
+##  Chat History
 
 Triova AI stores conversations during the session.
 
@@ -68,7 +68,7 @@ Features:
 
 ---
 
-## 🎨 Theme Switching
+##  Theme Switching
 
 The application supports dynamic interface customization.
 
@@ -81,7 +81,7 @@ Users can switch the appearance according to their preference.
 
 ---
 
-## 🧮 Math Challenge Game
+##  Math Challenge Game
 
 Triova AI includes an educational mini-game.
 
@@ -96,7 +96,7 @@ This feature adds an interactive learning element to the application.
 
 ---
 
-# 🏗️ System Architecture
+#  System Architecture
 
 ```
                  User
@@ -121,7 +121,7 @@ This feature adds an interactive learning element to the application.
 
 ---
 
-# 🛠️ Technologies Used
+#  Technologies Used
 
 ## Programming Language
 
@@ -161,23 +161,7 @@ Used to prevent the GUI from freezing during:
 
 ---
 
-# 📁 Project Structure
-
-```
-Triova-AI/
-│
-├── triova_ai.py          # Main application file
-│
-├── requirements.txt      # Required Python packages
-│
-├── README.md             # Project documentation
-│
-└── .env                  # API key configuration (not uploaded)
-```
-
----
-
-# ⚙️ Installation & Setup
+#  Installation & Setup
 
 ## 1. Clone the Repository
 
@@ -223,7 +207,7 @@ pip install -r requirements.txt
 
 ---
 
-# 🔑 API Configuration
+#  API Configuration
 
 Create a file named:
 
@@ -241,7 +225,7 @@ Never upload your API key publicly.
 
 ---
 
-# ▶️ Running the Application
+#  Running the Application
 
 Execute:
 
@@ -253,7 +237,7 @@ The application will open with a welcome screen and launch the Triova AI chatbot
 
 ---
 
-# 🖥️ Application Workflow
+#  Application Workflow
 
 1. User launches Triova AI.
 2. User enters a text query or provides voice input.
@@ -287,7 +271,7 @@ The application will open with a welcome screen and launch the Triova AI chatbot
 
 ---
 
-# 🚀 Future Enhancements
+#  Future Enhancements
 
 Possible improvements:
 
@@ -303,7 +287,7 @@ Possible improvements:
 
 ---
 
-# 🎯 Learning Outcomes
+#  Learning Outcomes
 
 Through this project, the following concepts are demonstrated:
 
@@ -318,7 +302,7 @@ Through this project, the following concepts are demonstrated:
 
 ---
 
-# 🤝 Contribution
+#  Contribution
 
 Contributions are welcome.
 
@@ -355,11 +339,11 @@ This project is licensed under the MIT License.
 
 # 👨‍💻 Author
 
-**Your Name**
+**Mohammed Mustafa**
 
 GitHub:
 ```
-https://github.com/yourusername
+https://github.com/MohammedMustafa786
 ```
 
 ---
